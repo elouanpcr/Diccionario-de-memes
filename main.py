@@ -17,6 +17,6 @@ for i in range(5):
         print(diccionario[palabra])
     
     else:
-        print("No se encuentra la palabra")
+        print("No se encuentra la palabra, perdon")
 
 print("Vuelva pronto")
